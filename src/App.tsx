@@ -8,6 +8,7 @@ import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Education from './components/Education';
 import Contact from './components/Contact';
+import { Analytics } from '@vercel/analytics/react';
 
 function Footer() {
   return (
@@ -68,6 +69,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <Analytics />
     </>
   );
 }
