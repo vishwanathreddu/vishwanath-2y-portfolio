@@ -18,6 +18,8 @@ function Footer() {
           <span style={{ color: 'var(--primary-light)' }}>Vishwanath Reddy</span>
           {' '}·{' '}
           Made with <span>♥</span> & TypeScript
+          {' '}·{' '}
+          v{__APP_VERSION__}
         </p>
       </div>
     </footer>

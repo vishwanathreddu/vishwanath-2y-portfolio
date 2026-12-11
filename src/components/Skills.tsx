@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Layout, Server, Lock, Database, Terminal, CheckCircle2 } from 'lucide-react';
+import { Layout, Server, Lock, Database, Terminal, Palette } from 'lucide-react';
 
 type SkillCategory = {
     icon: ReactNode;
@@ -14,14 +14,16 @@ const skillCategories: SkillCategory[] = [
         iconClass: 'icon-indigo',
         title: 'Frontend',
         skills: [
-            { name: 'React.js', color: 'tag-indigo' },
-            { name: 'Angular', color: 'tag-indigo' },
+            { name: 'Angular 19', color: 'tag-indigo' },
+            { name: 'React 19', color: 'tag-indigo' },
+            { name: 'Next.js', color: 'tag-indigo' },
             { name: 'TypeScript', color: 'tag-indigo' },
             { name: 'JavaScript (ES6+)', color: 'tag-indigo' },
             { name: 'HTML5', color: 'tag-indigo' },
-            { name: 'CSS3 / SCSS', color: 'tag-indigo' },
-            { name: 'Redux / NgRx', color: 'tag-purple' },
+            { name: 'CSS3', color: 'tag-indigo' },
+            { name: 'Signals', color: 'tag-purple' },
             { name: 'RxJS', color: 'tag-purple' },
+            { name: 'Reactive Forms', color: 'tag-purple' },
         ],
     },
     {
@@ -31,8 +33,10 @@ const skillCategories: SkillCategory[] = [
         skills: [
             { name: 'Node.js', color: 'tag-green' },
             { name: 'Express.js', color: 'tag-green' },
-            { name: 'REST APIs', color: 'tag-green' },
-            { name: 'JWT / OAuth2', color: 'tag-amber' },
+            { name: 'REST API Design', color: 'tag-green' },
+            { name: 'Middleware', color: 'tag-green' },
+            { name: 'Multer', color: 'tag-green' },
+            { name: 'JWT', color: 'tag-amber' },
         ],
     },
     {
@@ -42,6 +46,8 @@ const skillCategories: SkillCategory[] = [
         skills: [
             { name: 'Keycloak SSO', color: 'tag-amber' },
             { name: 'OpenID Connect', color: 'tag-amber' },
+            { name: 'TOTP 2FA', color: 'tag-amber' },
+            { name: 'JWE Encryption', color: 'tag-orange' },
             { name: 'Role-Based Access', color: 'tag-orange' },
             { name: 'Token Management', color: 'tag-orange' },
         ],
@@ -51,31 +57,35 @@ const skillCategories: SkillCategory[] = [
         iconClass: 'icon-cyan',
         title: 'Databases',
         skills: [
-            { name: 'PostgreSQL', color: 'tag-cyan' },
             { name: 'MongoDB', color: 'tag-green' },
+            { name: 'Mongoose', color: 'tag-green' },
             { name: 'MySQL', color: 'tag-cyan' },
+            { name: 'PostgreSQL', color: 'tag-cyan' },
+        ],
+    },
+    {
+        icon: <Palette size={20} />,
+        iconClass: 'icon-rose',
+        title: 'UI Libraries',
+        skills: [
+            { name: 'PrimeNG', color: 'tag-rose' },
+            { name: 'Angular Material', color: 'tag-indigo' },
+            { name: 'Material UI', color: 'tag-indigo' },
+            { name: 'Bootstrap 5', color: 'tag-purple' },
+            { name: 'Tailwind CSS', color: 'tag-cyan' },
         ],
     },
     {
         icon: <Terminal size={20} />,
         iconClass: 'icon-purple',
-        title: 'DevOps & Tools',
+        title: 'Tools',
         skills: [
             { name: 'Git / GitHub', color: 'tag-purple' },
-            { name: 'Docker', color: 'tag-cyan' },
-            { name: 'Linux', color: 'tag-amber' },
-            { name: 'Postman', color: 'tag-orange' },
             { name: 'VS Code', color: 'tag-indigo' },
-        ],
-    },
-    {
-        icon: <CheckCircle2 size={20} />,
-        iconClass: 'icon-rose',
-        title: 'Testing & Practices',
-        skills: [
-            { name: 'Agile / Scrum', color: 'tag-purple' },
-            { name: 'CI/CD', color: 'tag-green' },
-            { name: 'Code Review', color: 'tag-indigo' },
+            { name: 'Vite', color: 'tag-purple' },
+            { name: 'Postman', color: 'tag-orange' },
+            { name: 'Claude Code', color: 'tag-amber' },
+            { name: 'GitHub Copilot', color: 'tag-cyan' },
         ],
     },
 ];

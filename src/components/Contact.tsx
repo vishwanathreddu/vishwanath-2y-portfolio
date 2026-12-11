@@ -11,14 +11,14 @@ const contactLinks: {
         {
             icon: <Mail size={20} />,
             label: 'Email',
-            value: 'vishwanath.reddy@email.com',
-            href: 'mailto:vishwanath.reddy@email.com',
+            value: 'vishwanath.reddy.dev@gmail.com',
+            href: 'mailto:vishwanath.reddy.dev@gmail.com',
         },
         {
             icon: <Linkedin size={20} />,
             label: 'LinkedIn',
-            value: 'linkedin.com/in/vishwanathreddy',
-            href: 'https://www.linkedin.com/in/vishwanathreddy',
+            value: 'linkedin.com/in/vishwanath-reddy-883675237',
+            href: 'https://www.linkedin.com/in/vishwanath-reddy-883675237',
         },
         {
             icon: <Github size={20} />,
@@ -46,7 +46,7 @@ export default function Contact() {
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
         // Open default mail client with pre-filled data
-        const mailto = `mailto:vishwanath.reddy@email.com?subject=${encodeURIComponent(form.subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)}`;
+        const mailto = `mailto:vishwanath.reddy.dev@gmail.com?subject=${encodeURIComponent(form.subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)}`;
         window.open(mailto, '_blank');
         setForm(initialForm);
         setSent(true);

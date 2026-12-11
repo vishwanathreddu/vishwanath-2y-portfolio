@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Lock, BarChart2, Activity, Component, ExternalLink } from 'lucide-react';
+import { ShieldCheck, BarChart2, Activity, ExternalLink } from 'lucide-react';
 
 const projects: {
     icon: ReactNode;
@@ -13,47 +13,36 @@ const projects: {
     github: string;
 }[] = [
         {
-            icon: <Lock size={28} />,
+            icon: <ShieldCheck size={28} />,
             iconClass: 'proj-icon-indigo',
             borderClass: 'project-border-indigo',
-            title: 'Enterprise SSO Platform',
-            company: '@ Marlabs Inc.',
-            desc: 'Built a centralised Single Sign-On platform integrating Keycloak with multiple enterprise applications. Enabled seamless, secure authentication for 500+ users across departments using OAuth 2.0 and OIDC standards.',
-            tech: ['Keycloak', 'Angular', 'Node.js', 'OAuth 2.0', 'OIDC', 'PostgreSQL'],
-            techColors: ['tag-amber', 'tag-indigo', 'tag-green', 'tag-amber', 'tag-amber', 'tag-cyan'],
+            title: 'CVL-KRA: KYC Registration Agency',
+            company: '@ Remiges Technologies',
+            desc: 'Investor and intermediary onboarding, verification and compliance workflows for a SEBI-regulated KYC Registration Agency. Keycloak SSO with role-based route guards and role-based UI, reusable components, HTTP interceptors, lazy loading and OnPush change detection.',
+            tech: ['Angular 19', 'TypeScript', 'RxJS', 'Keycloak', 'REST APIs'],
+            techColors: ['tag-indigo', 'tag-indigo', 'tag-purple', 'tag-amber', 'tag-green'],
             github: 'https://github.com/vishwanathreddu',
         },
         {
             icon: <BarChart2 size={28} />,
             iconClass: 'proj-icon-cyan',
             borderClass: 'project-border-cyan',
-            title: 'Analytics Dashboard',
-            company: '@ Marlabs Inc.',
-            desc: 'Developed a real-time analytics and reporting dashboard with interactive charts, role-based data views, and export capabilities. Dramatically reduced time-to-insight for operations teams.',
-            tech: ['React', 'TypeScript', 'Node.js', 'ChartJS', 'Redux', 'PostgreSQL'],
-            techColors: ['tag-indigo', 'tag-indigo', 'tag-green', 'tag-cyan', 'tag-purple', 'tag-cyan'],
+            title: 'PaRRVA: Investment Advisory & Research Platform',
+            company: '@ Remiges Technologies',
+            desc: 'Role-based dashboards for SEBI-registered Investment Advisers, Research Analysts and Trading Members. Multi-step enrollment with payment and e-Sign integration, optional JWE payload encryption, and an admin module for user and role management, customer support, TAT/SLA tracking and intermediary reports.',
+            tech: ['React 19', 'TypeScript', 'Vite', 'JWE'],
+            techColors: ['tag-indigo', 'tag-indigo', 'tag-purple', 'tag-amber'],
             github: 'https://github.com/vishwanathreddu',
         },
         {
             icon: <Activity size={28} />,
-            iconClass: 'proj-icon-amber',
-            borderClass: 'project-border-amber',
-            title: 'Task & Workflow Manager',
-            company: '@ Marlabs Inc.',
-            desc: 'Engineered a project management tool with drag-and-drop Kanban boards, real-time collaboration with WebSockets, email notifications, and Gantt chart views for enterprise team productivity.',
-            tech: ['Angular', 'NestJS', 'WebSockets', 'MongoDB', 'Redis', 'Docker'],
-            techColors: ['tag-indigo', 'tag-purple', 'tag-cyan', 'tag-green', 'tag-rose', 'tag-cyan'],
-            github: 'https://github.com/vishwanathreddu',
-        },
-        {
-            icon: <Component size={28} />,
             iconClass: 'proj-icon-green',
             borderClass: 'project-border-green',
-            title: 'Angular Component Library',
-            company: '@ Open Source',
-            desc: 'Designed and published a reusable component library for Angular enterprise apps, including form builders, data tables, modals, and accessibility-compliant elements — used across 3 internal products.',
-            tech: ['Angular', 'TypeScript', 'SCSS', 'Jasmine', 'Karma', 'Storybook'],
-            techColors: ['tag-indigo', 'tag-indigo', 'tag-purple', 'tag-rose', 'tag-rose', 'tag-amber'],
+            title: 'Hospital Management System (MERN)',
+            company: '@ Full Stack Project',
+            desc: 'Full-stack hospital system with role-based modules for admin, doctors, nurses, reception, pharmacy, laboratory and patients. Express 5 REST API with JWT access/refresh tokens, bcrypt and central error handling; MongoDB transactions and unique/partial indexes prevent double-booked appointments and beds; React frontend with role-based routes and automatic token refresh.',
+            tech: ['React', 'Node.js', 'Express 5', 'MongoDB', 'Mongoose', 'Tailwind CSS'],
+            techColors: ['tag-indigo', 'tag-green', 'tag-green', 'tag-green', 'tag-cyan', 'tag-cyan'],
             github: 'https://github.com/vishwanathreddu',
         },
     ];

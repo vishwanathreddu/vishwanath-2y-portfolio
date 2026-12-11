@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { GraduationCap, School, Code, Trophy, BookOpen } from 'lucide-react';
+import { GraduationCap, School, Code, Award } from 'lucide-react';
 
 const education: {
     icon: ReactNode;
@@ -10,10 +10,10 @@ const education: {
 }[] = [
         {
             icon: <GraduationCap size={40} />,
-            degree: 'Bachelor of Science in Computer Science',
-            institution: 'RJS First Grade College, Karnataka',
-            detail: '2019 – 2023',
-            gpa: 'CGPA: 8.78 / 10',
+            degree: 'B.Sc. Computer Science',
+            institution: 'RJS First Grade College, Bengaluru City University',
+            detail: '2019 – 2022',
+            gpa: 'GPA: 8.78 / 10',
         },
         {
             icon: <School size={40} />,
@@ -30,24 +30,17 @@ const certifications: {
     name: string;
     org: string;
 }[] = [
-        
         {
             icon: <Code size={24} />,
             iconClass: 'cert-icon-indigo',
-            name: 'Meta Front-End Developer Certificate',
-            org: 'Meta (Coursera)',
+            name: 'Full Stack Web Development (MERN)',
+            org: 'Vector India Institute, Hyderabad · 2023',
         },
         {
-            icon: <Trophy size={24} />,
+            icon: <Award size={24} />,
             iconClass: 'cert-icon-green',
-            name: 'Full-Stack Developer Nanodegree',
-            org: 'Vector India Pvt. Ltd.',
-        },
-        {
-            icon: <BookOpen size={24} />,
-            iconClass: 'cert-icon-indigo',
-            name: 'Angular — The Complete Guide',
-            org: 'Udemy (Maximilian Schwarzmüller)',
+            name: "NCC 'B' and 'C' Certificates",
+            org: 'National Cadet Corps · 2022, 2023',
         },
     ];
 

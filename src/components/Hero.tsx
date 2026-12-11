@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import { Mail, Rocket, Github } from 'lucide-react';
 
 const roles = [
-    'Full-Stack Engineer',
-    'React & Angular Expert',
+    'Full Stack Developer',
+    'MEAN Stack Developer',
+    'MERN Stack Developer',
+    'Angular & React Developer',
     'Node.js Developer',
-    'Enterprise App Builder',
-    'Keycloak SSO Specialist',
 ];
 
 export default function Hero() {
@@ -28,8 +28,10 @@ export default function Hero() {
             if (displayed.length > 0) {
                 timeout = setTimeout(() => setDisplayed(displayed.slice(0, -1)), 40);
             } else {
-                setRoleIndex((i) => (i + 1) % roles.length);
-                setTyping(true);
+                timeout = setTimeout(() => {
+                    setRoleIndex((i) => (i + 1) % roles.length);
+                    setTyping(true);
+                }, 300);
             }
         }
         return () => clearTimeout(timeout);
@@ -61,9 +63,9 @@ export default function Hero() {
                     </div>
 
                     <p className="hero-desc">
-                        Full-Stack Engineer with <strong>2+ years</strong> of experience building secure,
-                        scalable enterprise web applications. Specialized in Angular &amp; React SPA
-                        architecture with strong Node.js backend expertise.
+                        Full Stack Developer with <strong>3 years</strong> of experience building enterprise
+                        web applications in the fintech and KYC compliance domain, primarily in Angular 19,
+                        with production work in React 19 and full-stack apps on Node.js, Express &amp; MongoDB.
                     </p>
 
                     <div className="hero-actions">
@@ -94,11 +96,11 @@ export default function Hero() {
 
                     <div className="hero-stats">
                         <div className="stat-item">
-                            <span className="stat-number">2+</span>
+                            <span className="stat-number">3</span>
                             <span className="stat-label">Years Experience</span>
                         </div>
                         <div className="stat-item">
-                            <span className="stat-number">4+</span>
+                            <span className="stat-number">3</span>
                             <span className="stat-label">Key Projects</span>
                         </div>
                         {/* <div className="stat-item">

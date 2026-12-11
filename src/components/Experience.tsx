@@ -1,16 +1,17 @@
 const experiences = [
     {
         date: 'Feb 2024 – Present',
-        role: 'Software Engineer',
-        company: 'Remiges technolgies pvt ltd',
+        role: 'Software Developer',
+        company: 'Remiges Technologies Pvt. Ltd.',
         type: 'Full-time',
         items: [
-            'Architected and maintained enterprise-grade Angular & React SPAs used by 500+ internal users.',
-            'Integrated Keycloak SSO with OAuth 2.0 / OIDC for secure authentication across multiple services.',
-            'Built RESTful APIs using Node.js & Express, reducing API latency by 30%.',
-            'Collaborated with cross-functional Agile teams to deliver features on tight sprint cycles.',
-            'Led frontend refactoring initiative, improving code coverage from 40% to 78%.',
-            'Designed role-based access control (RBAC) modules enforcing fine-grained permissions.',
+            'CVL-KRA (Angular 19): Developed investor and intermediary onboarding, verification and compliance workflows for a SEBI-regulated KYC Registration Agency serving intermediaries.',
+            'Integrated REST APIs; worked with backend developers on request/response contracts, validation rules and error codes.',
+            'Implemented Keycloak SSO with role-based route guards and role-based UI across user roles.',
+            'Built reusable components and HTTP interceptors, and optimized performance using lazy loading and OnPush change detection.',
+            'PaRRVA (React 19): Built role-based dashboards for SEBI-registered Investment Advisers, Research Analysts and Trading Members.',
+            'Developed multi-step enrollment with payment and e-Sign integration, plus optional JWE payload encryption.',
+            'Built the admin module: user and role management, customer support, TAT/SLA tracking and intermediary reports.',
         ],
     },
     // {
